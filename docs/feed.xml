@@ -5,7 +5,55 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Mon, 30 Nov 2026 08:15:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:27:42 +0000</lastBuildDate>
+<item>
+<title>Rush Agency — кейсы — изменены H2, текст, ссылки</title>
+<link>https://www.rush-agency.ru/cases/</link>
+<guid isPermaLink="false">eb6e05e39c4337eebeee17c22e4312abeeb5386000ddecf2e5d2acae24dd8a87</guid>
+<pubDate>Mon, 30 Nov 2026 21:27:12 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H2</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ CRO-оптимизация сайта B2B-логистической компании</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Паразитное SEO для колледжа</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ CRO-оптимизация сайта B2B-логистической компании</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Паразитное SEO для колледжа</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://www.rush-agency.ru/cases/cro-b2b-logistik</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.rush-agency.ru/cases/parazitnoe-seo-college</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Nevsky Agency — Яндекс Директ — изменены текст</title>
+<link>https://nevsky.agency/yandex-direct</link>
+<guid isPermaLink="false">bf2b6ddebeb72786965f1a492d33b877060a2b6581854ec8c08480bf1ea9ba78</guid>
+<pubDate>Mon, 30 Nov 2026 21:27:07 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Хочу выразить благодарность Команде Владислава, в первую очередь, за результат, за великолепный сайт-визитку для Клиники! С удовольствием рекомендую ребят за профессиональный подход, за простой и понятный алгоритм коммуникации, за оперативные корректировки,…</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>IT-Agency — карьера — изменены H1, H2, H3, текст, ссылки</title>
 <link>https://www.it-agency.ru/career/</link>
