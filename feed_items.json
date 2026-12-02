@@ -1,5 +1,33 @@
 [
   {
+    "title": "IT-Agency — компания — изменены текст",
+    "link": "https://www.it-agency.ru/company/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Лучшее агентское медиа в диджитале — Академия IT‑Agency</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Лучшее агентское медиа в диджитале — Академия IT-Agency</li>\n</ul>",
+    "date": "2026-12-02T08:59:40.941692+00:00",
+    "guid": "46c2af680fe51c2b16b94ab33ce442a1b316e83563aa35154ca112b0d98e1916"
+  },
+  {
+    "title": "IT-Agency — академия — изменены текст",
+    "link": "https://www.it-agency.ru/academy/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Исследования IT-Agency</li>\n</ul>",
+    "date": "2026-12-02T08:59:40.488310+00:00",
+    "guid": "2b9518168f89bb3798434587a344a825cae35af174b0ab5910d15b0d9eda3a67"
+  },
+  {
+    "title": "IT-Agency — главная — изменены текст",
+    "link": "https://www.it-agency.ru/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Лучшее агентское медиа в диджитале — Академия IT‑Agency</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Лучшее агентское медиа в диджитале — Академия IT-Agency</li>\n</ul>",
+    "date": "2026-12-02T08:59:39.407221+00:00",
+    "guid": "d509b8f4565bf8de182b29438a0a1836f8acddc62f622fe9a5ac95cd2d2ab6f8"
+  },
+  {
+    "title": "Rush Agency — вакансии — изменены TITLE, Description, H1, H2, текст, ссылки",
+    "link": "https://www.rush-agency.ru/jobs/",
+    "description": "<h3>Изменён TITLE</h3>\n<p><strong>Было:</strong><br>Вакансии - Rush Agency</p>\n<p><strong>Стало:</strong><br>Rush Agency</p>\n<h3>Изменён META DESCRIPTION</h3>\n<p><strong>Было:</strong><br>Присоединяйтесь к команде RUSH AGENCY ⚡ Продвижение вашего бизнеса в digital-среде</p>\n<p><strong>Стало:</strong><br></p>\n<h3>Изменения H1</h3>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Присоединяйтесь к команде Rush Agency</li>\n</ul>\n<h3>Изменения H2</h3>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Работать у нас здорово!</li>\n<li>➖ Открытые вакансии</li>\n<li>➖ Не нашли подходящую вакансию?</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Присоединяйтесь к команде Rush Agency</li>\n<li>➖ Работать у нас здорово!</li>\n<li>➖ Не нашли подходящую вакансию?</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.rush-agency.ru/jobs/middle-seo-global</li>\n<li>➖ https://www.rush-agency.ru/jobs/middle-seo-speczialist</li>\n<li>➖ https://www.rush-agency.ru/jobs/senior-seo-speczialist</li>\n</ul>",
+    "date": "2026-12-02T08:59:35.492055+00:00",
+    "guid": "ad4564e67fbe08ddebbac250e5268ebaf94abcb6d4e8d9882690c952287f3389"
+  },
+  {
     "title": "IT-Agency — проекты — изменены H3, текст, ссылки",
     "link": "https://www.it-agency.ru/projects/",
     "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Вернули рассылки к пиковым показателям и спасли репутацию домена</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Вернули рассылки к пиковым показателям и спасли репутацию домена</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/projects/cases/medical-domain-reputation</li>\n</ul>",

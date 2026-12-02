@@ -5,7 +5,94 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Tue, 01 Dec 2026 10:53:40 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 09:00:01 +0000</lastBuildDate>
+<item>
+<title>IT-Agency — компания — изменены текст</title>
+<link>https://www.it-agency.ru/company/</link>
+<guid isPermaLink="false">46c2af680fe51c2b16b94ab33ce442a1b316e83563aa35154ca112b0d98e1916</guid>
+<pubDate>Wed, 02 Dec 2026 08:59:40 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Лучшее агентское медиа в диджитале — Академия IT‑Agency</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Лучшее агентское медиа в диджитале — Академия IT-Agency</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>IT-Agency — академия — изменены текст</title>
+<link>https://www.it-agency.ru/academy/</link>
+<guid isPermaLink="false">2b9518168f89bb3798434587a344a825cae35af174b0ab5910d15b0d9eda3a67</guid>
+<pubDate>Wed, 02 Dec 2026 08:59:40 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Исследования IT-Agency</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>IT-Agency — главная — изменены текст</title>
+<link>https://www.it-agency.ru/</link>
+<guid isPermaLink="false">d509b8f4565bf8de182b29438a0a1836f8acddc62f622fe9a5ac95cd2d2ab6f8</guid>
+<pubDate>Wed, 02 Dec 2026 08:59:39 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Лучшее агентское медиа в диджитале — Академия IT‑Agency</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Лучшее агентское медиа в диджитале — Академия IT-Agency</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Rush Agency — вакансии — изменены TITLE, Description, H1, H2, текст, ссылки</title>
+<link>https://www.rush-agency.ru/jobs/</link>
+<guid isPermaLink="false">ad4564e67fbe08ddebbac250e5268ebaf94abcb6d4e8d9882690c952287f3389</guid>
+<pubDate>Wed, 02 Dec 2026 08:59:35 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменён TITLE</h3>
+<p><strong>Было:</strong><br>Вакансии - Rush Agency</p>
+<p><strong>Стало:</strong><br>Rush Agency</p>
+<h3>Изменён META DESCRIPTION</h3>
+<p><strong>Было:</strong><br>Присоединяйтесь к команде RUSH AGENCY ⚡ Продвижение вашего бизнеса в digital-среде</p>
+<p><strong>Стало:</strong><br></p>
+<h3>Изменения H1</h3>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Присоединяйтесь к команде Rush Agency</li>
+</ul>
+<h3>Изменения H2</h3>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Работать у нас здорово!</li>
+<li>➖ Открытые вакансии</li>
+<li>➖ Не нашли подходящую вакансию?</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Присоединяйтесь к команде Rush Agency</li>
+<li>➖ Работать у нас здорово!</li>
+<li>➖ Не нашли подходящую вакансию?</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.rush-agency.ru/jobs/middle-seo-global</li>
+<li>➖ https://www.rush-agency.ru/jobs/middle-seo-speczialist</li>
+<li>➖ https://www.rush-agency.ru/jobs/senior-seo-speczialist</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>IT-Agency — проекты — изменены H3, текст, ссылки</title>
 <link>https://www.it-agency.ru/projects/</link>
