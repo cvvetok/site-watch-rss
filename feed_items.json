@@ -1,5 +1,12 @@
 [
   {
+    "title": "AdvertPro — главная — изменены H2, текст",
+    "link": "https://www.advertpro.ru/",
+    "description": "<h3>Изменения H2</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Смотрите, как мы работаем</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Смотрите, как мы работаем</li>\n</ul>",
+    "date": "2026-12-04T16:58:54.443310+00:00",
+    "guid": "53ef277e6ad41864d62a2c098ab2355a2fe4bce2975164dc34dd23006f1a9e9c"
+  },
+  {
     "title": "IT-Agency — академия — изменены H3, текст, ссылки",
     "link": "https://www.it-agency.ru/academy/",
     "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Превращаем email-маркетинг в процесс: наводим порядок в подготовке писем и делегируем задачу ИИ за 7 шагов</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Сквозная аналитика для мобильного приложения: как связать установку с источником трафика</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Превращаем email-маркетинг в процесс: наводим порядок в подготовке писем и делегируем задачу ИИ за 7 шагов</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Сквозная аналитика для мобильного приложения: как связать установку с источником трафика</li>\n<li>➖ Анна Данчева, интернет-маркетолог</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/academy/7-steps-to-fix-crm-marketing-with-ai</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.it-agency.ru/academy/end-to-end-analytics-for-the-mobile-app</li>\n</ul>",
