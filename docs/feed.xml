@@ -5,7 +5,81 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Sun, 13 Dec 2026 00:05:19 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 13:25:40 +0000</lastBuildDate>
+<item>
+<title>Nevsky Agency — SEO — изменены TITLE, Description, текст, ссылки</title>
+<link>https://nevsky.agency/seo</link>
+<guid isPermaLink="false">9b5ddf720d64794a4eb646b704cbb40556d694cd9e6bf38f1c2b5801033f217d</guid>
+<pubDate>Sun, 13 Dec 2026 13:24:52 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменён TITLE</h3>
+<p><strong>Было:</strong><br>SEO-продвижение сайта в Яндексе в СПб: цены | Невский Маркетинг</p>
+<p><strong>Стало:</strong><br>SEO в СПб — продвижение сайта в Яндексе за 49 000 ₽ в месяц</p>
+<h3>Изменён META DESCRIPTION</h3>
+<p><strong>Было:</strong><br>SEO-продвижение сайта в Яндексе в Санкт-Петербурге и по России: план на полгода по Вордстату, страницы, статьи, техническая часть. Цена 49 000 ₽ в месяц.</p>
+<p><strong>Стало:</strong><br>SEO для бизнеса в Санкт-Петербурге и по России за 49 000 ₽ в месяц. В первый месяц составим план на полгода. В цену входят тексты, технические правки и GEO.</p>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ 49 000 ₽ в месяц. В первый месяц соберём запросы и составим план на полгода. Дальше создаём страницы, исправляем ошибки и показываем, сколько заявок пришло из поиска.</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Пишем план на полгода: какие страницы, статьи и публикации выйдут и под какие запросы. Делаем их сами и раз в месяц показываем, что вышло и сколько заявок пришло из поиска.</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://nevsky.agency/otrasli/arenda-spectehniki</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Nevsky Agency — Яндекс Директ — изменены H3, ссылки</title>
+<link>https://nevsky.agency/yandex-direct</link>
+<guid isPermaLink="false">3be0149c4e6e1a332293506955f6790c4c9ce9925ece3a285578881046db72df</guid>
+<pubDate>Sun, 13 Dec 2026 13:24:52 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H3</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Сайты</li>
+<li>➕ Реклама и SEO</li>
+<li>➕ ИИ и автоматизация</li>
+<li>➕ Производство и B2B</li>
+<li>➕ Отрасли</li>
+<li>➕ Агентство</li>
+<li>➕ Где работаем</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://nevsky.agency/otrasli/arenda-spectehniki</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Nevsky Agency — главная — изменены текст, ссылки</title>
+<link>https://nevsky.agency/</link>
+<guid isPermaLink="false">c9b129eb83fd66082fb7c1ebaff6ff67c27877fe525c4ba35739819a360cdd10</guid>
+<pubDate>Sun, 13 Dec 2026 13:24:51 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ 155 проектов в портфолио</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ 154 проекта в портфолио</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://nevsky.agency/otrasli/arenda-spectehniki</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Nevsky Agency — SEO — изменены H3</title>
 <link>https://nevsky.agency/seo</link>
