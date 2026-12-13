@@ -446,7 +446,7 @@
         "https://ac-u.ru/upload/resize_cache/iblock/d97/800_800_0/iy5ofvxb28ttkte1fcmg62xev86ejd91.jpg"
       ]
     },
-    "checked_at": "2026-12-12T07:42:33.596993+00:00"
+    "checked_at": "2026-12-13T00:04:32.540598+00:00"
   },
   "https://ac-u.ru/seo/": {
     "name": "Акцепт — SEO",
@@ -1026,7 +1026,7 @@
         "https://ac-u.ru/upload/resize_cache/iblock/d97/800_800_0/iy5ofvxb28ttkte1fcmg62xev86ejd91.jpg"
       ]
     },
-    "checked_at": "2026-12-12T07:42:34.229589+00:00"
+    "checked_at": "2026-12-13T00:04:33.279789+00:00"
   },
   "https://ac-u.ru/sozdanie-saitov/": {
     "name": "Акцепт — создание сайтов",
@@ -1276,7 +1276,7 @@
         "https://ac-u.ru/upload/resize_cache/iblock/d97/800_800_0/iy5ofvxb28ttkte1fcmg62xev86ejd91.jpg"
       ]
     },
-    "checked_at": "2026-12-12T07:42:34.690604+00:00"
+    "checked_at": "2026-12-13T00:04:33.807889+00:00"
   },
   "https://nan.ru/": {
     "name": "NAN — главная",
@@ -1407,7 +1407,7 @@
         "https://nan.ru/web-support/tehpodderzhka.html"
       ]
     },
-    "checked_at": "2026-12-12T07:42:35.660414+00:00"
+    "checked_at": "2026-12-13T00:04:35.058832+00:00"
   },
   "https://artena.ru/": {
     "name": "Artena — главная",
@@ -1423,7 +1423,7 @@
         "https://artena.ru/protect971/index.php"
       ]
     },
-    "checked_at": "2026-12-12T07:42:37.776999+00:00"
+    "checked_at": "2026-12-13T00:04:37.673678+00:00"
   },
   "https://vmeste.marketing/": {
     "name": "Vmeste Marketing — главная",
@@ -1528,11 +1528,11 @@
         "https://vmeste.marketing/privacy"
       ]
     },
-    "checked_at": "2026-12-12T07:42:39.186602+00:00"
+    "checked_at": "2026-12-13T00:04:39.596803+00:00"
   },
   "https://nevsky.agency/": {
     "name": "Nevsky Agency — главная",
-    "hash": "f3f023160832956b9b8c253dc5ff4d85b5341086e715bf39492b320476c76336",
+    "hash": "f5792812cbaf3df4931ee398c0789e80a48f58e936ac773f148da50f1a152ca5",
     "snapshot": {
       "title": "Маркетинговое агентство: сайт, реклама и ИИ | Невский Маркетинг",
       "description": "Маркетинговое агентство «Невский Маркетинг»: сайты и Яндекс Директ для малого и среднего бизнеса, ИИ для расчётов, КП и ответов клиентам. Москва, Петербург, Сочи.",
@@ -1562,7 +1562,13 @@
         "Что сейчас не устраивает?",
         "Как удобнее получить разбор?",
         "Куда прислать разбор?",
-        "Спасибо!"
+        "Спасибо!",
+        "Реклама и SEO",
+        "ИИ и автоматизация",
+        "Производство и B2B",
+        "Отрасли",
+        "Агентство",
+        "Где работаем"
       ],
       "text_blocks": [
         "Сайты делаем и дорабатываем",
@@ -1869,7 +1875,7 @@
         "https://nevsky.agency/yandex-karty"
       ]
     },
-    "checked_at": "2026-12-12T07:42:40.092623+00:00"
+    "checked_at": "2026-12-13T00:04:40.930920+00:00"
   },
   "https://nevsky.agency/yandex-direct": {
     "name": "Nevsky Agency — Яндекс Директ",
@@ -2182,11 +2188,11 @@
         "https://nevsky.agency/yandex-karty"
       ]
     },
-    "checked_at": "2026-12-12T07:42:40.440497+00:00"
+    "checked_at": "2026-12-13T00:04:41.390434+00:00"
   },
   "https://nevsky.agency/seo": {
     "name": "Nevsky Agency — SEO",
-    "hash": "f8202125c71071760d2646ca507f5e75fa18db39134e35e9613caf0cbc0542f2",
+    "hash": "6fddb2c89dc63014e1bfbc7c4fcef8847a3a0d40aaa3c663a250259949c329e1",
     "snapshot": {
       "title": "SEO-продвижение сайта в Яндексе в СПб: цены | Невский Маркетинг",
       "description": "SEO-продвижение сайта в Яндексе в Санкт-Петербурге и по России: план на полгода по Вордстату, страницы, статьи, техническая часть. Цена 49 000 ₽ в месяц.",
@@ -2232,7 +2238,14 @@
         "Спасибо!",
         "Спрос в отрасли",
         "Структура сайта",
-        "План на шесть месяцев"
+        "План на шесть месяцев",
+        "Сайты",
+        "Реклама и SEO",
+        "ИИ и автоматизация",
+        "Производство и B2B",
+        "Отрасли",
+        "Агентство",
+        "Где работаем"
       ],
       "text_blocks": [
         "Сайты делаем и дорабатываем",
@@ -2518,7 +2531,7 @@
         "https://nevsky.agency/yandex-karty"
       ]
     },
-    "checked_at": "2026-12-12T07:42:40.683629+00:00"
+    "checked_at": "2026-12-13T00:04:41.689629+00:00"
   },
   "https://www.advertpro.ru/": {
     "name": "AdvertPro — главная",
@@ -2938,7 +2951,7 @@
         "https://www.advertpro.ru/uslugi/upravlenie-reputaciey/prodvizhenie-na-kartah"
       ]
     },
-    "checked_at": "2026-12-12T07:42:42.327583+00:00"
+    "checked_at": "2026-12-13T00:04:43.760587+00:00"
   },
   "https://www.rush-agency.ru/": {
     "name": "Rush Agency — главная",
@@ -3196,7 +3209,7 @@
         "https://www.rush-agency.ru/wp-content/uploads/2023/05/dogovor-na-seo-konsalting-dlya-sajta-2023_rush-agency.pdf"
       ]
     },
-    "checked_at": "2026-12-12T07:42:43.569558+00:00"
+    "checked_at": "2026-12-13T00:04:45.135269+00:00"
   },
   "https://www.rush-agency.ru/cases/": {
     "name": "Rush Agency — кейсы",
@@ -3381,7 +3394,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:45.579304+00:00"
+    "checked_at": "2026-12-13T00:04:45.678233+00:00"
   },
   "https://www.rush-agency.ru/about/": {
     "name": "Rush Agency — о компании",
@@ -3898,7 +3911,7 @@
         "https://www.rush-agency.ru/wp-content/uploads/2026/07/pochemu-vklady-i-investiczii-ne-sdelayut-tebya-bogatym-anar-babaev-na-pensiyu-v-35.mp4"
       ]
     },
-    "checked_at": "2026-12-12T07:42:46.073400+00:00"
+    "checked_at": "2026-12-13T00:04:46.266991+00:00"
   },
   "https://www.rush-agency.ru/blog/": {
     "name": "Rush Agency — блог",
@@ -4141,7 +4154,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:46.607516+00:00"
+    "checked_at": "2026-12-13T00:04:46.908742+00:00"
   },
   "https://www.rush-agency.ru/contacts/": {
     "name": "Rush Agency — контакты",
@@ -4314,7 +4327,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:47.646301+00:00"
+    "checked_at": "2026-12-13T00:04:47.469707+00:00"
   },
   "https://www.rush-agency.ru/jobs/": {
     "name": "Rush Agency — вакансии",
@@ -4484,7 +4497,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:48.472052+00:00"
+    "checked_at": "2026-12-13T00:04:48.006405+00:00"
   },
   "https://www.rush-agency.ru/partners/": {
     "name": "Rush Agency — партнёры",
@@ -4668,7 +4681,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:49.556524+00:00"
+    "checked_at": "2026-12-13T00:04:48.563366+00:00"
   },
   "https://www.rush-agency.ru/reviews/": {
     "name": "Rush Agency — отзывы",
@@ -4868,7 +4881,7 @@
         "https://www.rush-agency.ru/wp-content/uploads/2026/08/dreamwhite.jpg"
       ]
     },
-    "checked_at": "2026-12-12T07:42:50.476121+00:00"
+    "checked_at": "2026-12-13T00:04:49.103432+00:00"
   },
   "https://www.rush-agency.ru/seo-prodvizhenie/": {
     "name": "Rush Agency — SEO-продвижение",
@@ -5138,7 +5151,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:50.939401+00:00"
+    "checked_at": "2026-12-13T00:04:49.668292+00:00"
   },
   "https://www.rush-agency.ru/prodvizhenie-sajta-za-rubezhom/": {
     "name": "Rush Agency — продвижение сайта за рубежом",
@@ -5349,7 +5362,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:51.409729+00:00"
+    "checked_at": "2026-12-13T00:04:50.257533+00:00"
   },
   "https://www.rush-agency.ru/prodvizhenie-sajta-v-ai/": {
     "name": "Rush Agency — продвижение сайта в AI",
@@ -5573,7 +5586,7 @@
         "https://www.rush-agency.ru/soglasie-na-reklamnuyu-i-informaczionnuyu-rassylku"
       ]
     },
-    "checked_at": "2026-12-12T07:42:51.851959+00:00"
+    "checked_at": "2026-12-13T00:04:50.811432+00:00"
   },
   "https://www.rush-agency.ru/orm/": {
     "name": "Rush Agency — ORM",
@@ -5945,7 +5958,7 @@
         "https://www.rush-agency.ru/wp-content/uploads/2026/10/kak-zashhitit-reputacziyu-biznesa-v-internete-chernyj-pr-negativnye-otzyvy-i-shantazh-serm-orm.mp4"
       ]
     },
-    "checked_at": "2026-12-12T07:42:53.316692+00:00"
+    "checked_at": "2026-12-13T00:04:51.454732+00:00"
   },
   "https://www.it-agency.ru/": {
     "name": "IT-Agency — главная",
@@ -6092,7 +6105,7 @@
         "https://www.it-agency.ru/worths"
       ]
     },
-    "checked_at": "2026-12-12T07:42:54.383971+00:00"
+    "checked_at": "2026-12-13T00:04:52.821962+00:00"
   },
   "https://www.it-agency.ru/projects/": {
     "name": "IT-Agency — проекты",
@@ -6962,7 +6975,7 @@
         "https://www.it-agency.ru/services/seo"
       ]
     },
-    "checked_at": "2026-12-12T07:42:55.014636+00:00"
+    "checked_at": "2026-12-13T00:04:53.549427+00:00"
   },
   "https://www.it-agency.ru/services/": {
     "name": "IT-Agency — услуги",
@@ -7145,7 +7158,7 @@
         "https://www.it-agency.ru/services/yandex-direct-contextual-advertising"
       ]
     },
-    "checked_at": "2026-12-12T07:42:55.237623+00:00"
+    "checked_at": "2026-12-13T00:04:53.830668+00:00"
   },
   "https://www.it-agency.ru/academy/": {
     "name": "IT-Agency — академия",
@@ -7404,7 +7417,7 @@
         "https://www.it-agency.ru/services/seo"
       ]
     },
-    "checked_at": "2026-12-12T07:42:55.561296+00:00"
+    "checked_at": "2026-12-13T00:04:54.209771+00:00"
   },
   "https://www.it-agency.ru/career/": {
     "name": "IT-Agency — карьера",
@@ -7515,7 +7528,7 @@
         "https://www.it-agency.ru/services/seo"
       ]
     },
-    "checked_at": "2026-12-12T07:42:55.826085+00:00"
+    "checked_at": "2026-12-13T00:04:54.552873+00:00"
   },
   "https://www.it-agency.ru/company/": {
     "name": "IT-Agency — компания",
@@ -7615,7 +7628,7 @@
         "https://www.it-agency.ru/worths"
       ]
     },
-    "checked_at": "2026-12-12T07:42:56.000506+00:00"
+    "checked_at": "2026-12-13T00:04:54.790096+00:00"
   },
   "https://www.it-agency.ru/contacts/": {
     "name": "IT-Agency — контакты",
@@ -7707,7 +7720,7 @@
         "https://www.it-agency.ru/services/seo"
       ]
     },
-    "checked_at": "2026-12-12T07:42:56.166826+00:00"
+    "checked_at": "2026-12-13T00:04:55.014054+00:00"
   },
   "https://ingate.ru/": {
     "name": "Ingate — главная",
@@ -7918,7 +7931,7 @@
         "https://ingate.ru/wikipedia"
       ]
     },
-    "checked_at": "2026-12-11T15:01:01.557391+00:00"
+    "checked_at": "2026-12-13T00:04:59.799657+00:00"
   },
   "https://ingate.ru/uslugi/": {
     "name": "Ingate — услуги",
@@ -8105,7 +8118,7 @@
         "https://ingate.ru/wikipedia"
       ]
     },
-    "checked_at": "2026-12-12T07:43:55.140823+00:00"
+    "checked_at": "2026-12-13T00:05:01.893791+00:00"
   },
   "https://ingate.ru/cases/": {
     "name": "Ingate — кейсы",
@@ -8215,7 +8228,7 @@
         "https://ingate.ru/wikipedia"
       ]
     },
-    "checked_at": "2026-12-12T07:43:58.279227+00:00"
+    "checked_at": "2026-12-13T00:05:02.867310+00:00"
   },
   "https://ingate.ru/company/": {
     "name": "Ingate — компания",
@@ -8311,7 +8324,7 @@
         "https://ingate.ru/wikipedia"
       ]
     },
-    "checked_at": "2026-12-12T07:44:00.644315+00:00"
+    "checked_at": "2026-12-13T00:05:03.773428+00:00"
   },
   "https://ingate.ru/blog/": {
     "name": "Ingate — блог",
@@ -8446,7 +8459,7 @@
         "https://ingate.ru/wikipedia"
       ]
     },
-    "checked_at": "2026-12-12T07:44:05.860794+00:00"
+    "checked_at": "2026-12-13T00:05:07.955526+00:00"
   },
   "https://kokocgroup.ru/": {
     "name": "Kokoc Group — главная",
@@ -8509,7 +8522,7 @@
         "https://kokocgroup.ru/user_agreement"
       ]
     },
-    "checked_at": "2026-12-12T07:44:07.766719+00:00"
+    "checked_at": "2026-12-13T00:05:13.312096+00:00"
   },
   "https://kokocgroup.ru/about/": {
     "name": "Kokoc Group — о компании",
@@ -8556,7 +8569,7 @@
         "https://kokocgroup.ru/user_agreement"
       ]
     },
-    "checked_at": "2026-12-12T07:44:08.047569+00:00"
+    "checked_at": "2026-12-13T00:05:13.625285+00:00"
   },
   "https://kokocgroup.ru/blog": {
     "name": "Kokoc Group — блог",
@@ -8655,7 +8668,7 @@
         "https://kokocgroup.ru/user_agreement"
       ]
     },
-    "checked_at": "2026-12-12T07:44:08.922341+00:00"
+    "checked_at": "2026-12-13T00:05:14.531215+00:00"
   },
   "https://career.kokocgroup.ru/": {
     "name": "Kokoc Group — карьера",
@@ -8730,7 +8743,7 @@
         "https://career.kokocgroup.ru/vacancies?job_type=Развитие и поддержка бизнеса"
       ]
     },
-    "checked_at": "2026-12-12T07:44:09.882098+00:00"
+    "checked_at": "2026-12-13T00:05:15.730670+00:00"
   },
   "https://kokocgroup.ru/contacts/": {
     "name": "Kokoc Group — контакты",
@@ -8775,7 +8788,7 @@
         "https://kokocgroup.ru/user_agreement"
       ]
     },
-    "checked_at": "2026-12-12T07:44:10.077330+00:00"
+    "checked_at": "2026-12-13T00:05:15.965461+00:00"
   },
   "https://realweb.ru/": {
     "name": "Realweb — главная",
@@ -8822,7 +8835,7 @@
         "https://realweb.ru/sout"
       ]
     },
-    "checked_at": "2026-12-12T07:44:11.210959+00:00"
+    "checked_at": "2026-12-13T00:05:17.428107+00:00"
   },
   "https://realweb.ru/case": {
     "name": "Realweb — кейсы",
@@ -8860,7 +8873,7 @@
         "https://realweb.ru/sout"
       ]
     },
-    "checked_at": "2026-12-12T07:44:11.482410+00:00"
+    "checked_at": "2026-12-13T00:05:17.995230+00:00"
   },
   "https://realweb.ru/researches": {
     "name": "Realweb — исследования",
@@ -8898,7 +8911,7 @@
         "https://realweb.ru/sout"
       ]
     },
-    "checked_at": "2026-12-12T07:44:11.940848+00:00"
+    "checked_at": "2026-12-13T00:05:18.571516+00:00"
   },
   "https://realweb.ru/about-us": {
     "name": "Realweb — о компании",
@@ -8936,7 +8949,7 @@
         "https://realweb.ru/sout"
       ]
     },
-    "checked_at": "2026-12-12T07:44:12.517983+00:00"
+    "checked_at": "2026-12-13T00:05:18.987130+00:00"
   },
   "https://realweb.ru/career": {
     "name": "Realweb — карьера",
@@ -8977,7 +8990,7 @@
         "https://realweb.ru/sout"
       ]
     },
-    "checked_at": "2026-12-12T07:44:13.096735+00:00"
+    "checked_at": "2026-12-13T00:05:19.635284+00:00"
   },
   "https://realweb.ru/contacts": {
     "name": "Realweb — контакты",
@@ -9015,7 +9028,7 @@
         "https://realweb.ru/sout"
       ]
     },
-    "checked_at": "2026-12-12T07:44:13.579910+00:00"
+    "checked_at": "2026-12-13T00:05:19.935169+00:00"
   },
   "https://hr.ingate.ru/": {
     "name": "Ingate — карьера",
@@ -9387,6 +9400,6 @@
         "https://hr.ingate.ru/vacancy/current.php?ID=18623"
       ]
     },
-    "checked_at": "2026-12-11T00:08:01.914139+00:00"
+    "checked_at": "2026-12-13T00:05:12.493678+00:00"
   }
 }
