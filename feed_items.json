@@ -1,5 +1,12 @@
 [
   {
+    "title": "Rush Agency — кейсы — изменены H2, текст, ссылки",
+    "link": "https://www.rush-agency.ru/cases/",
+    "description": "<h3>Изменения H2</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Интернет-магазин в Германии на Shopify</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ SEO для интернет-магазина электроники на Битриксе</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Интернет-магазин в Германии на Shopify</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ SEO для интернет-магазина электроники на Битриксе</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/cases/seo-internet-magazin-germaniya</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.rush-agency.ru/cases/seo-internet-magazin-elektroniki</li>\n</ul>",
+    "date": "2026-12-15T16:50:30.783921+00:00",
+    "guid": "6549cbc0d818be70d2a01943262d7a2daa181efcfe40cf7a8e283d219b00b7a5"
+  },
+  {
     "title": "IT-Agency — контакты — изменены ссылки",
     "link": "https://www.it-agency.ru/contacts/",
     "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/speakers</li>\n</ul>",
