@@ -5,7 +5,42 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:03:54 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:58:41 +0000</lastBuildDate>
+<item>
+<title>Rush Agency — кейсы — изменены H2, текст, ссылки</title>
+<link>https://www.rush-agency.ru/cases/</link>
+<guid isPermaLink="false">96b4653982b099c9b199507f529ebd293a3221e81554ecdb62aa3e54147c2189</guid>
+<pubDate>Wed, 16 Dec 2026 18:58:08 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H2</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ SEO и CRO для страхового брокера (B2B)</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ SEO для B2B SaaS: рост через маркетплейс-контент</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ SEO и CRO для страхового брокера (B2B)</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ SEO для B2B SaaS: рост через маркетплейс-контент</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://www.rush-agency.ru/cases/seo-cro-dlya-strahovogo-brokera</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.rush-agency.ru/cases/seo-marketplejs-stranicy-dlya-b2b-saas</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>AdvertPro — главная — изменены текст, ссылки</title>
 <link>https://www.advertpro.ru/</link>
