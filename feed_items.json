@@ -1,5 +1,19 @@
 [
   {
+    "title": "IT-Agency — академия — изменены H3, текст, ссылки",
+    "link": "https://www.it-agency.ru/academy/",
+    "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Я создала свой тайм-трекер без разработчиков и опубликовала его в магазине расширений Chrome с помощью нейросети</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Я создала свой тайм-трекер без разработчиков и опубликовала его в магазине расширений Chrome с помощью нейросети</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/academy/ai-workspace-structure</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.it-agency.ru/academy/i-made-a-time-tracker-with-ai</li>\n</ul>",
+    "date": "2026-12-17T14:25:20.604212+00:00",
+    "guid": "db6dee9702d3e8d9ac5a2791f1afaec77ce45b1429b45d68b4a19c7821264083"
+  },
+  {
+    "title": "IT-Agency — главная — изменены H3, текст, ссылки",
+    "link": "https://www.it-agency.ru/",
+    "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Превращаем email-маркетинг в процесс: наводим порядок в подготовке писем и делегируем задачу ИИ за 7 шагов</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Академия ∙ 17 декабря</li>\n<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>\n<li>➕ Карина Тихонова, старший интернет-маркетолог</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Академия ∙ 2 декабря</li>\n<li>➖ Превращаем email-маркетинг в процесс: наводим порядок в подготовке писем и делегируем задачу ИИ за 7 шагов</li>\n<li>➖ Павел Злобин, зам. руководителя по производственной части</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/academy/ai-workspace-structure</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.it-agency.ru/academy/7-steps-to-fix-crm-marketing-with-ai</li>\n</ul>",
+    "date": "2026-12-17T14:25:19.428773+00:00",
+    "guid": "5d988036e8dd414cd54ce7d5a98d2d65c90d552b06c6cb97ab73d4050e535e77"
+  },
+  {
     "title": "Rush Agency — кейсы — изменены H2, текст, ссылки",
     "link": "https://www.rush-agency.ru/cases/",
     "description": "<h3>Изменения H2</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ SEO и CRO для страхового брокера (B2B)</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ SEO для B2B SaaS: рост через маркетплейс-контент</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ SEO и CRO для страхового брокера (B2B)</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ SEO для B2B SaaS: рост через маркетплейс-контент</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/cases/seo-cro-dlya-strahovogo-brokera</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.rush-agency.ru/cases/seo-marketplejs-stranicy-dlya-b2b-saas</li>\n</ul>",

@@ -5,7 +5,81 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Thu, 17 Dec 2026 07:17:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:25:59 +0000</lastBuildDate>
+<item>
+<title>IT-Agency — академия — изменены H3, текст, ссылки</title>
+<link>https://www.it-agency.ru/academy/</link>
+<guid isPermaLink="false">db6dee9702d3e8d9ac5a2791f1afaec77ce45b1429b45d68b4a19c7821264083</guid>
+<pubDate>Thu, 17 Dec 2026 14:25:20 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H3</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Я создала свой тайм-трекер без разработчиков и опубликовала его в магазине расширений Chrome с помощью нейросети</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Я создала свой тайм-трекер без разработчиков и опубликовала его в магазине расширений Chrome с помощью нейросети</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://www.it-agency.ru/academy/ai-workspace-structure</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.it-agency.ru/academy/i-made-a-time-tracker-with-ai</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>IT-Agency — главная — изменены H3, текст, ссылки</title>
+<link>https://www.it-agency.ru/</link>
+<guid isPermaLink="false">5d988036e8dd414cd54ce7d5a98d2d65c90d552b06c6cb97ab73d4050e535e77</guid>
+<pubDate>Thu, 17 Dec 2026 14:25:19 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H3</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Превращаем email-маркетинг в процесс: наводим порядок в подготовке писем и делегируем задачу ИИ за 7 шагов</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Академия ∙ 17 декабря</li>
+<li>➕ Как организовать проекты для ИИ, чтобы агент не заблудился в папках и не сжигал токены</li>
+<li>➕ Карина Тихонова, старший интернет-маркетолог</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Академия ∙ 2 декабря</li>
+<li>➖ Превращаем email-маркетинг в процесс: наводим порядок в подготовке писем и делегируем задачу ИИ за 7 шагов</li>
+<li>➖ Павел Злобин, зам. руководителя по производственной части</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://www.it-agency.ru/academy/ai-workspace-structure</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.it-agency.ru/academy/7-steps-to-fix-crm-marketing-with-ai</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Rush Agency — кейсы — изменены H2, текст, ссылки</title>
 <link>https://www.rush-agency.ru/cases/</link>
