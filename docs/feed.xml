@@ -5,7 +5,42 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Fri, 18 Dec 2026 05:18:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:41:15 +0000</lastBuildDate>
+<item>
+<title>Kokoc Group — блог — изменены H3, текст, ссылки</title>
+<link>https://kokocgroup.ru/blog</link>
+<guid isPermaLink="false">311b5d5269d5c4eecb19b9258a5821cca44f920c4da947bc5b5e2088620542e8</guid>
+<pubDate>Fri, 18 Dec 2026 12:41:10 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H3</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Долгая сделка: почему онлайн-образование стало одной из самых выгодных ниш для CPA-рынка</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Лид-магнит собирает контакты, но не продаёт: четыре сценария автоматизации в Telegram и VK</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Долгая сделка: почему онлайн-образование стало одной из самых выгодных ниш для CPA-рынка</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Лид-магнит собирает контакты, но не продаёт: четыре сценария автоматизации в Telegram и VK</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://kokocgroup.ru/blog/dolgaia-sdelka-pochemu-onlain-obrazovanie-stalo-odnoi-iz-samykh-vygodnykh-nish-dlia-cpa-rynka</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://kokocgroup.ru/blog/lid-magnit-sobiraet-kontakty-no-ne-prodaiot-chetyre-stsenariia-avtomatizatsii-v-telegram-i-vk</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>AdvertPro — главная — изменены текст</title>
 <link>https://www.advertpro.ru/</link>
