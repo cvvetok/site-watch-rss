@@ -5,7 +5,71 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Sun, 20 Dec 2026 20:03:20 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 23:32:07 +0000</lastBuildDate>
+<item>
+<title>Nevsky Agency — SEO — изменены H2, текст, ссылки</title>
+<link>https://nevsky.agency/seo</link>
+<guid isPermaLink="false">842258e3aa9525d793a481e341a77035d119ea4ad79510bffeed65f630a142a3</guid>
+<pubDate>Sun, 20 Dec 2026 23:31:42 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H2</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Как устроено продвижение</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Как устроено продвижение</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://nevsky.agency/komanda</li>
+<li>➕ https://nevsky.agency/oferta/isaev/v1</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://nevsky.agency/offer_website</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Nevsky Agency — Яндекс Директ — изменены ссылки</title>
+<link>https://nevsky.agency/yandex-direct</link>
+<guid isPermaLink="false">5d090d94cf363ae27ceb8bdda258aa51ae18af730ceb9af7fbb2e8ebe98b3525</guid>
+<pubDate>Sun, 20 Dec 2026 23:31:41 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://nevsky.agency/komanda</li>
+<li>➕ https://nevsky.agency/oferta/isaev/v1</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://nevsky.agency/offer_website</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Nevsky Agency — главная — изменены ссылки</title>
+<link>https://nevsky.agency/</link>
+<guid isPermaLink="false">ae5efb52e07447c28034b26bb36093cf72ba1d75aece46d22b07ab12d532d226</guid>
+<pubDate>Sun, 20 Dec 2026 23:31:41 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://nevsky.agency/komanda</li>
+<li>➕ https://nevsky.agency/oferta/isaev/v1</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://nevsky.agency/offer_website</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Kokoc Group — блог — изменены H3, текст, ссылки</title>
 <link>https://kokocgroup.ru/blog</link>

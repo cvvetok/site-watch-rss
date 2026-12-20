@@ -1,5 +1,26 @@
 [
   {
+    "title": "Nevsky Agency — SEO — изменены H2, текст, ссылки",
+    "link": "https://nevsky.agency/seo",
+    "description": "<h3>Изменения H2</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Как устроено продвижение</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Как устроено продвижение</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://nevsky.agency/komanda</li>\n<li>➕ https://nevsky.agency/oferta/isaev/v1</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://nevsky.agency/offer_website</li>\n</ul>",
+    "date": "2026-12-20T23:31:42.351895+00:00",
+    "guid": "842258e3aa9525d793a481e341a77035d119ea4ad79510bffeed65f630a142a3"
+  },
+  {
+    "title": "Nevsky Agency — Яндекс Директ — изменены ссылки",
+    "link": "https://nevsky.agency/yandex-direct",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://nevsky.agency/komanda</li>\n<li>➕ https://nevsky.agency/oferta/isaev/v1</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://nevsky.agency/offer_website</li>\n</ul>",
+    "date": "2026-12-20T23:31:41.949018+00:00",
+    "guid": "5d090d94cf363ae27ceb8bdda258aa51ae18af730ceb9af7fbb2e8ebe98b3525"
+  },
+  {
+    "title": "Nevsky Agency — главная — изменены ссылки",
+    "link": "https://nevsky.agency/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://nevsky.agency/komanda</li>\n<li>➕ https://nevsky.agency/oferta/isaev/v1</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://nevsky.agency/offer_website</li>\n</ul>",
+    "date": "2026-12-20T23:31:41.521468+00:00",
+    "guid": "ae5efb52e07447c28034b26bb36093cf72ba1d75aece46d22b07ab12d532d226"
+  },
+  {
     "title": "Kokoc Group — блог — изменены H3, текст, ссылки",
     "link": "https://kokocgroup.ru/blog",
     "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Долгая сделка: почему онлайн-образование стало одной из самых выгодных ниш для CPA-рынка</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Лид-магнит собирает контакты, но не продаёт: четыре сценария автоматизации в Telegram и VK</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Долгая сделка: почему онлайн-образование стало одной из самых выгодных ниш для CPA-рынка</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Лид-магнит собирает контакты, но не продаёт: четыре сценария автоматизации в Telegram и VK</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://kokocgroup.ru/blog/dolgaia-sdelka-pochemu-onlain-obrazovanie-stalo-odnoi-iz-samykh-vygodnykh-nish-dlia-cpa-rynka</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://kokocgroup.ru/blog/lid-magnit-sobiraet-kontakty-no-ne-prodaiot-chetyre-stsenariia-avtomatizatsii-v-telegram-i-vk</li>\n</ul>",
