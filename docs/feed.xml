@@ -5,7 +5,48 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Mon, 21 Dec 2026 05:35:46 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:11:56 +0000</lastBuildDate>
+<item>
+<title>Kokoc Group — блог — изменены H3, текст, ссылки</title>
+<link>https://kokocgroup.ru/blog</link>
+<guid isPermaLink="false">044992b39306059c0b3c592e7d938e9c14fc73a66f0b7f9da3b9c55f5bb357a5</guid>
+<pubDate>Mon, 21 Dec 2026 15:11:50 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H3</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Маркетинг доказательств: как алгоритмы меняют роль рекламы</li>
+<li>➕ Маркетинг клиник в 2026 году: где сайты теряют пациентов — разбор ошибок</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Момент Дану-ны: где взрослые на самом деле учатся</li>
+<li>➖ Сначала бесплатный шаг, потом продажа: как бизнес меняет воронки в мессенджерах</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Маркетинг доказательств: как алгоритмы меняют роль рекламы</li>
+<li>➕ Маркетинг клиник в 2026 году: где сайты теряют пациентов — разбор ошибок</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Момент Дану-ны: где взрослые на самом деле учатся</li>
+<li>➖ Сначала бесплатный шаг, потом продажа: как бизнес меняет воронки в мессенджерах</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://kokocgroup.ru/blog/marketing-dokazatelstv-kak-algoritmy-meniaiut-rol-reklamy</li>
+<li>➕ https://kokocgroup.ru/blog/marketing-klinik-v-2026-godu-gde-saity-teriaiut-patsientov-razbor-oshibok</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://kokocgroup.ru/blog/moment-danuny-gde-vzroslye-na-samom-dele-uchatsia</li>
+<li>➖ https://kokocgroup.ru/blog/snachala-besplatnyi-shag-potom-prodazha-kak-biznes-meniaet-voronki-v-messendzherakh</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Nevsky Agency — SEO — изменены H2, текст, ссылки</title>
 <link>https://nevsky.agency/seo</link>
