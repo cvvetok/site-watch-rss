@@ -5,7 +5,67 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Wed, 23 Dec 2026 00:28:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:16:30 +0000</lastBuildDate>
+<item>
+<title>IT-Agency — компания — изменены текст</title>
+<link>https://www.it-agency.ru/company/</link>
+<guid isPermaLink="false">a59cb6f920c1067cceafd8fb0ef25d7538fd4f50d12ff129a2f32dfb6df56d1e</guid>
+<pubDate>Wed, 23 Dec 2026 07:16:21 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Маркетинговые агентства</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>IT-Agency — услуги — изменены текст</title>
+<link>https://www.it-agency.ru/services/</link>
+<guid isPermaLink="false">2d74529834cb30a4815d23efe85961ba66618da75d8142e2f97eb29299ceaa1b</guid>
+<pubDate>Wed, 23 Dec 2026 07:16:20 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Маркетинговые агентства</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Агентство года по ASO</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>IT-Agency — проекты — изменены текст</title>
+<link>https://www.it-agency.ru/projects/</link>
+<guid isPermaLink="false">04a62c62b9fd6c43be5b4fbe3bdad681a1cb07e6f88ac7871f721ed850aa3d9d</guid>
+<pubDate>Wed, 23 Dec 2026 07:16:20 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Маркетинговые агентства</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Агентство года по ASO</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>IT-Agency — главная — изменены текст</title>
+<link>https://www.it-agency.ru/</link>
+<guid isPermaLink="false">f4855bc8d4505072fb61b08e354ace433fb3dd14645933b9dc355c3d676758f3</guid>
+<pubDate>Wed, 23 Dec 2026 07:16:20 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Маркетинговые агентства</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>IT-Agency — проекты — изменены H3, текст, ссылки</title>
 <link>https://www.it-agency.ru/projects/</link>

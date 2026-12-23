@@ -1,5 +1,33 @@
 [
   {
+    "title": "IT-Agency — компания — изменены текст",
+    "link": "https://www.it-agency.ru/company/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Маркетинговые агентства</li>\n</ul>",
+    "date": "2026-12-23T07:16:21.551158+00:00",
+    "guid": "a59cb6f920c1067cceafd8fb0ef25d7538fd4f50d12ff129a2f32dfb6df56d1e"
+  },
+  {
+    "title": "IT-Agency — услуги — изменены текст",
+    "link": "https://www.it-agency.ru/services/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Маркетинговые агентства</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Агентство года по ASO</li>\n</ul>",
+    "date": "2026-12-23T07:16:20.787664+00:00",
+    "guid": "2d74529834cb30a4815d23efe85961ba66618da75d8142e2f97eb29299ceaa1b"
+  },
+  {
+    "title": "IT-Agency — проекты — изменены текст",
+    "link": "https://www.it-agency.ru/projects/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Маркетинговые агентства</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Агентство года по ASO</li>\n</ul>",
+    "date": "2026-12-23T07:16:20.576435+00:00",
+    "guid": "04a62c62b9fd6c43be5b4fbe3bdad681a1cb07e6f88ac7871f721ed850aa3d9d"
+  },
+  {
+    "title": "IT-Agency — главная — изменены текст",
+    "link": "https://www.it-agency.ru/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Маркетинговые агентства</li>\n</ul>",
+    "date": "2026-12-23T07:16:20.042005+00:00",
+    "guid": "f4855bc8d4505072fb61b08e354ace433fb3dd14645933b9dc355c3d676758f3"
+  },
+  {
     "title": "IT-Agency — проекты — изменены H3, текст, ссылки",
     "link": "https://www.it-agency.ru/projects/",
     "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Доработали 400+ статей блога под GEO, получили вдвое больше трафика и больше регистраций</li>\n<li>➕ Кейс производителя теплоносителей: за три месяца доля ответов ChatGPT с упоминанием бренда выросла</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ регистраций из нейросетей</li>\n<li>➕ Доработали 400+ статей блога под GEO, получили вдвое больше трафика и больше регистраций</li>\n<li>➕ Кейс производителя теплоносителей: за три месяца доля ответов ChatGPT с упоминанием бренда выросла</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/projects/cases/heat-transfer-fluid-geo-case</li>\n<li>➕ https://www.it-agency.ru/projects/cases/litres-authors-geo-case</li>\n</ul>",
