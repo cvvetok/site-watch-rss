@@ -2,6 +2,41 @@
   {
     "title": "IT-Agency — компания — изменены текст",
     "link": "https://www.it-agency.ru/company/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ ТОП-1 маркетинговое агентство</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Маркетинговые агентства</li>\n</ul>",
+    "date": "2026-12-23T14:53:49.823382+00:00",
+    "guid": "e23db4595f11973de0f52fbb17347ae2168d0d9562b508be8d59f06ef0cd2ac5"
+  },
+  {
+    "title": "IT-Agency — услуги — изменены текст",
+    "link": "https://www.it-agency.ru/services/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ ТОП-1 маркетинговое агентство</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Маркетинговые агентства</li>\n</ul>",
+    "date": "2026-12-23T14:53:49.095543+00:00",
+    "guid": "4a14a8a4ffe948a62e3b0796770dbdeb8ff9a5f8edb6672ac0e15f419a78aa24"
+  },
+  {
+    "title": "IT-Agency — проекты — изменены текст",
+    "link": "https://www.it-agency.ru/projects/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ ТОП-1 маркетинговое агентство</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Маркетинговые агентства</li>\n</ul>",
+    "date": "2026-12-23T14:53:48.859464+00:00",
+    "guid": "9eee843a398c7d48bb804318d836d8566907dd1c0fb20e8eebd3a736e41d2158"
+  },
+  {
+    "title": "IT-Agency — главная — изменены текст",
+    "link": "https://www.it-agency.ru/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ ТОП-1 маркетинговое агентство</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Маркетинговые агентства</li>\n</ul>",
+    "date": "2026-12-23T14:53:48.277949+00:00",
+    "guid": "25cc10fea5e46e62782e2ed57d8709db891599b379d37e79b8e2ead4ffd7be6a"
+  },
+  {
+    "title": "Rush Agency — кейсы — изменены H2, текст, ссылки",
+    "link": "https://www.rush-agency.ru/cases/",
+    "description": "<h3>Изменения H2</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ SEO для онлайн-брокера: трафик х3,1 за год на блоге</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ CRO-оптимизация сайта B2B-логистической компании</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ SEO для онлайн-брокера: трафик х3,1 за год на блоге</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ CRO-оптимизация сайта B2B-логистической компании</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/cases/seo-dlya-online-brokera</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.rush-agency.ru/cases/cro-b2b-logistik</li>\n</ul>",
+    "date": "2026-12-23T14:53:41.780321+00:00",
+    "guid": "64fc165d71e258eaa275688d56542e8d145d049a951e87cc58accf61adb2adcd"
+  },
+  {
+    "title": "IT-Agency — компания — изменены текст",
+    "link": "https://www.it-agency.ru/company/",
     "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Маркетинговые агентства</li>\n</ul>",
     "date": "2026-12-23T07:16:21.551158+00:00",
     "guid": "a59cb6f920c1067cceafd8fb0ef25d7538fd4f50d12ff129a2f32dfb6df56d1e"
