@@ -5,7 +5,48 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Thu, 24 Dec 2026 08:49:32 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:29:02 +0000</lastBuildDate>
+<item>
+<title>Kokoc Group — блог — изменены H3, текст, ссылки</title>
+<link>https://kokocgroup.ru/blog</link>
+<guid isPermaLink="false">a186b5f8b45a80ff1806067142b7c73c71e89dc8e0e38fef807fd8a82eb41c4f</guid>
+<pubDate>Thu, 24 Dec 2026 16:28:54 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H3</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Аутсорс или штат: сможет ли бизнес заменить подрядчиков на ИИ</li>
+<li>➕ Кейс Kokoc Performance и «АртФлора»: рост узнаваемости на 12%</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Как Divan.ru искал покупателей мебели за пределами привычных аудиторий</li>
+<li>➖ Каждый второй e-commerce-блогер видит отток рекламодателей — 93% авторов ищут новые площадки для заработка</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Аутсорс или штат: сможет ли бизнес заменить подрядчиков на ИИ</li>
+<li>➕ Кейс Kokoc Performance и «АртФлора»: рост узнаваемости на 12%</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Как Divan.ru искал покупателей мебели за пределами привычных аудиторий</li>
+<li>➖ Каждый второй e-commerce-блогер видит отток рекламодателей — 93% авторов ищут новые площадки для заработка</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://kokocgroup.ru/blog/autsors-ili-shtat-smozhet-li-biznes-zamenit-podriadchikov-na-ii</li>
+<li>➕ https://kokocgroup.ru/blog/keis-kokoc-performance-i-artflora-rost-uznavaemosti-na-12</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://kokocgroup.ru/blog/kak-divanru-iskal-pokupatelej-mebeli-za-predelami-privychnykh-auditorij</li>
+<li>➖ https://kokocgroup.ru/blog/kazhdyj-vtoroj-e-commerce-bloger-vidit-ottok-reklamodatelej--93-avtorov-ishhut-novye-ploshhadki-dlya-zarabotka</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>IT-Agency — компания — изменены текст</title>
 <link>https://www.it-agency.ru/company/</link>
