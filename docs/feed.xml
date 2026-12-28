@@ -5,7 +5,216 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Mon, 28 Dec 2026 06:24:08 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:46:46 +0000</lastBuildDate>
+<item>
+<title>Rush Agency — блог — изменены текст, ссылки</title>
+<link>https://www.rush-agency.ru/blog/</link>
+<guid isPermaLink="false">ac2c81fdf093314ffc4186185563012cfdf9e34d5977d2e851af3747b4ae6311</guid>
+<pubDate>Mon, 28 Dec 2026 17:46:19 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Отдельно поговорим про медицину. Она относится к YMYL (Your Money or Your Life), то есть к темам, которые влияют на здоровье, финансы и безопасность человека. По документации Google Search Central , для таких тем системы поиска придают больший вес контенту с сильным E-E-A-T: опытом, экспертностью, авторитетностью и доверием. Сам E-E-A-T, по словам Google, отдельным фактором ранжирования не является.</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Можно сделать рейтинг компаний у себя на сайте, но люди с недоверием относятся к компании, которая сама сравнивает себя с конкурентами. Но именно по таким запросам, рейтингам и ТОПам клиенты решают, к какой компании обратиться. С помощью паразитного SEO компания попадает в подборку на сторонней площадке, которую поисковые системы показывают в топе по запросам такого формата.</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://www.rush-agency.ru/blog/kak-vybrat-seo-agentstvo</li>
+<li>➕ https://www.rush-agency.ru/blog/seo-prodvizhenie-kartochek-tovarov</li>
+<li>➕ https://www.rush-agency.ru/blog/seo-s-oplatoj-za-rezultat</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.rush-agency.ru/blog/poiskovyj-marketing-mediczinskih-czentrov</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Rush Agency — главная — изменены TITLE, Description, H1, H2, H3, текст, ссылки</title>
+<link>https://www.rush-agency.ru/</link>
+<guid isPermaLink="false">d6032ca7234a2990d3bc1093632fa51473002b11467e948ff3355f68fef5c92c</guid>
+<pubDate>Mon, 28 Dec 2026 17:46:17 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменён TITLE</h3>
+<p><strong>Было:</strong><br>Продвижение сайтов агентство Москва</p>
+<p><strong>Стало:</strong><br>Раскрутка и продвижение сайтов в топ — SEO-агентство в Москве</p>
+<h3>Изменён META DESCRIPTION</h3>
+<p><strong>Было:</strong><br>🚀 Агентство по продвижению сайтов в Москве ⚡️ Rush Agencу ⚡️ Приводим поисковой трафик 📈 улучшаем конверсию вашего сайта 🎯 повышаем продажи 💸 Более 500 успешных кейсов 💼 Go в топ вместе с нами! ✈️</p>
+<p><strong>Стало:</strong><br>Rush Agency выводит сайты в топ Яндекса и Google с 2013 года и повышает видимость в нейросетях. SEO продвижение и раскрутка, GEO для ИИ, SERM и CRO. 500+ кейсов.</p>
+<h3>Изменения H1</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ SEO-агентство для роста в поиске и AI</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ SEO-агентство нового поколения Rush Agency</li>
+</ul>
+<h3>Изменения H2</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ Признание рынка и награды</li>
+<li>➕ Нам доверяют</li>
+<li>➕ Услуги агентства: SEO, GEO и Репутация в одной команде</li>
+<li>➕ Что мешает вашему сайту приводить клиентов</li>
+<li>➕ Кейсы</li>
+<li>➕ 5 шагов от заявки до отчёта</li>
+<li>➕ Технологии и AI в работе агентства</li>
+<li>➕ Команда, которая отвечает за результат</li>
+<li>➕ Отзывы наших клиентов</li>
+<li>➕ Благодарственные письма клиентов</li>
+<li>➕ Делимся экспертизой на конференциях</li>
+<li>➕ Блог о продвижении в поиске и нейросетях</li>
+<li>➕ Вопросы и ответы</li>
+<li>➕ Получите бесплатный аудит сайта</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Основные направления</li>
+<li>➖ Продвигаем сайты из разных ниш: e‑commerce, агрегаторы и порталы, fintech, b2b и igaming</li>
+<li>➖ Решаем задачи из разных отраслей</li>
+<li>➖ Rush Agency ваш AI-driven digital‑партнер</li>
+<li>➖ Получите стратегию и смету для роста вашего бизнеса</li>
+<li>➖ FAQ</li>
+<li>➖ Отзывы клиентов</li>
+<li>➖ Узнайте, как увеличить онлайн‑продажи вашего сайта</li>
+</ul>
+<h3>Изменения H3</h3>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ Наша миссия</li>
+<li>➖ Наши ценности</li>
+<li>➖ Делимся знаниями и растим рынок</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ SEO-агентство для роста в поиске и AI</li>
+<li>➕ Выводим сайты в топ Яндекса и Google, добиваемся рекомендаций в ответах нейросетей и защищаем репутацию бренда. Работаем с бизнесом в Москве, по России и за рубежом. Первые результаты от 3 месяцев благодаря собственным AI-разработкам.</li>
+<li>➕ SEO, GEO, ORM в одной команде</li>
+<li>➕ 1500+ проектов с 2013 года</li>
+<li>➕ Rush Analytics · SEO Agents собственные AI-сервисы</li>
+<li>➕ №1 SEO-агентство года Ruward 2025 и 2026</li>
+<li>➕ Прогноз трафика до начала работы Составим стратегию продвижения и прогноз трафика для предсказуемости результата</li>
+<li>➕ Международное SEO Продвигаем сайты по всему миру: СНГ, США, Европа, ОАЭ и Латинская Америка</li>
+<li>➕ AI-native агентство AI берёт на себя рутину, эксперты отвечают за стратегию и результат</li>
+<li>➕ Признание рынка и награды</li>
+<li>➕ Подтверждаем экспертизу в продвижении сайтов и управлении репутацией, занимая ведущие позиции в отраслевых рейтингах. Высокие места в рейтингах формируются опросами клиентов и анализом результатов по реальным проектам. Аккредитация Минцифры и статус резидента «Сколково» говорят о статусе, который агентство подтверждает из года в год.</li>
+<li>➕ 1 место Агентство года — SEO , Ruward Award, 2026 (откроется в новой вкладке) Точка зрения рынка Ruward Award, 2026</li>
+<li>➕ Агентство года — SEO , Ruward Award, 2026 (откроется в новой вкладке)</li>
+<li>➕ 1 место Кубковый рейтинг SEO-агентств , Ruward, 2026 (откроется в новой вкладке) Ruward, 2026</li>
+<li>➕ Кубковый рейтинг SEO-агентств , Ruward, 2026 (откроется в новой вкладке)</li>
+<li>➕ 1 место Агентство года — SEO , Ruward Award, 2025 (откроется в новой вкладке) Точка зрения рынка Ruward Award, 2025</li>
+<li>➕ Агентство года — SEO , Ruward Award, 2025 (откроется в новой вкладке)</li>
+<li>➕ 2 место Кейс года — SEO , Ruward Award, 2026 (откроется в новой вкладке) Точка зрения рынка Ruward Award, 2026</li>
+<li>➕ Кейс года — SEO , Ruward Award, 2026 (откроется в новой вкладке)</li>
+<li>➕ 2 место Кейс года — ORM , Ruward Award, 2026 (откроется в новой вкладке) включая SERM Ruward Award, 2026</li>
+<li>➕ Кейс года — ORM , Ruward Award, 2026 (откроется в новой вкладке)</li>
+<li>➕ 3 место Агентство года — ORM , Ruward Award, 2026 (откроется в новой вкладке) включая SERM Ruward Award, 2026</li>
+<li>➕ Агентство года — ORM , Ruward Award, 2026 (откроется в новой вкладке)</li>
+<li>➕ 3 место Рейтинг качества в сегменте «SEO» , AdIndex, 2024 (откроется в новой вкладке) AdIndex, 2024</li>
+<li>➕ Рейтинг качества в сегменте «SEO» , AdIndex, 2024 (откроется в новой вкладке)</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ SEO-агентство нового поколения Rush Agency</li>
+<li>➖ Мы объединяем скорость AI и опыт экспертов, чтобы находить больше решений, запускать проекты быстрее и делать это только белыми методами при том же бюджете</li>
+<li>➖ в СНГ, США, ОАЭ, Европе</li>
+<li>➖ в рейтингах AdIndex, Marketing Tech</li>
+<li>➖ AI в приоритете. Качество в итоге</li>
+<li>➖ Прогноз лидов до начала работы</li>
+<li>➖ Основные направления</li>
+<li>➖ Мы не делаем просто SEO — мы создаем платформу для роста вашего бизнеса через органику, данные и AI</li>
+<li>➖ Первый результат: от 3 мес.</li>
+<li>➖ Отчетный период: каждые 2 нед.</li>
+<li>➖ Отправьте заявку и узнайте, как мы можем помочь вашему бизнесу</li>
+<li>➖ Продвигаем сайты из разных ниш: e‑commerce, агрегаторы и порталы, fintech, b2b и igaming</li>
+<li>➖ Решаем задачи из разных отраслей</li>
+<li>➖ Работаем в 25+ нишах и адаптируем каждую стратегию под цели бизнеса, а не под поисковые алгоритмы. Вместо SEO «ради позиций» — стратегии, которые приносят заявки, узнаваемость и возврат инвестиций</li>
+<li>➖ Старт работ 10.04.2016</li>
+<li>➖ Тематика Сервис для организации командировок</li>
+<li>➖ Цель Вывести домен в ТОП по целевым запросам</li>
+<li>➖ Услуга SEO-продвижение в поиске</li>
+<li>➖ Результат на 11.02.26 Конверсия поискового трафика в продажи 1,2%</li>
+<li>➖ Услуга SEO-продвижение</li>
+<li>➖ Цель Увеличить трафик</li>
+<li>➖ Результат на 05.05.25 Увеличили трафик на 500%</li>
+<li>➖ Rush Agency ваш AI-driven digital‑партнер</li>
+<li>➖ Помогаем бизнесу получать больше из органики на рынках РФ, США, ЕС и ОАЭ. Используем AI и опыт команды, работаем только белыми методами и делаем работу прозрачной</li>
+<li>➖ Наш AI-движок для внутренних процессов ускоряет работу в 3 раза, а эксперты отвечают за стратегию и качество</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://www.rush-agency.ru/author/a-tsygankova</li>
+<li>➕ https://www.rush-agency.ru/author/e-krashenkov</li>
+<li>➕ https://www.rush-agency.ru/author/r-slingov</li>
+<li>➕ https://www.rush-agency.ru/author/sergey-k</li>
+<li>➕ https://www.rush-agency.ru/blog/chto-takoe-parazitnoe-seo</li>
+<li>➕ https://www.rush-agency.ru/blog/kak-vybrat-seo-agentstvo</li>
+<li>➕ https://www.rush-agency.ru/blog/kak-zanyat-top-1-v-google-maps</li>
+<li>➕ https://www.rush-agency.ru/blog/seo-byudzhet-na-2027-god</li>
+<li>➕ https://www.rush-agency.ru/blog/seo-ili-kontekstnaya-reklama</li>
+<li>➕ https://www.rush-agency.ru/blog/seo-prodvizhenie-kartochek-tovarov</li>
+<li>➕ https://www.rush-agency.ru/blog/seo-prodvizhenie-lendinga</li>
+<li>➕ https://www.rush-agency.ru/blog/seo-s-oplatoj-za-rezultat</li>
+<li>➕ https://www.rush-agency.ru/cases/reputacziya-dlya-crm-platformy</li>
+<li>➕ https://www.rush-agency.ru/cases/rigla-uberegli-trafik-aptek-ot-nulevoj-indeksaczii</li>
+<li>➕ https://www.rush-agency.ru/cases/seo-geo-dlya-saas-monitoringa-czen</li>
+<li>➕ https://www.rush-agency.ru/cases/seo-i-geo-dlya-turoperatora-polyarnyh-kruizov</li>
+<li>➕ https://www.rush-agency.ru/cases/seo-vinoteka-winemore</li>
+<li>➕ https://www.rush-agency.ru/cases/zashhita-reputaczii-kompanii-ot-moshennicheskogo-ispolzovaniya-rekvizitov</li>
+<li>➕ https://www.rush-agency.ru/wp-content/uploads/2026/12/letter-avtodom-2.webp</li>
+<li>➕ https://www.rush-agency.ru/wp-content/uploads/2026/12/letter-bars-konsalting-2.webp</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.rush-agency.ru/cases/artskillsru</li>
+<li>➖ https://www.rush-agency.ru/cases/biggame</li>
+<li>➖ https://www.rush-agency.ru/cases/bolshoj-rost-malenkogo-sajta-umnozhaem-na-7-trafik-v-uzkoj-nishe</li>
+<li>➖ https://www.rush-agency.ru/cases/composit-tracks-rost-trafika-v-3-raza-i-vyvod-v-top-10</li>
+<li>➖ https://www.rush-agency.ru/cases/elyts-rost-trafika-v-2-raza-i-povyshenie-prodazh-v-15</li>
+<li>➖ https://www.rush-agency.ru/cases/est-li-zhizn-v-seo-dlya-sajta-ivent-agentstva-eventyon</li>
+<li>➖ https://www.rush-agency.ru/cases/fish-caviar</li>
+<li>➖ https://www.rush-agency.ru/cases/kak-internet-magazinu-obojti-marketplejsy-i-vdvoe-uvelichit-trafik</li>
+<li>➖ https://www.rush-agency.ru/cases/libertex</li>
+<li>➖ https://www.rush-agency.ru/cases/rybakiru</li>
+<li>➖ https://www.rush-agency.ru/cases/saas-servis-v-top-strategiya-protiv-gigantov</li>
+<li>➖ https://www.rush-agency.ru/cases/servis-pomoshhnik-dlya-aliexpress-ot-bdt-group-v-55-raz-uvelichili-trafik</li>
+<li>➖ https://www.rush-agency.ru/cases/studylab-rost-trafika-na-70</li>
+<li>➖ https://www.rush-agency.ru/cases/tolko-pobeda-kak-trafik-sajta-energetikov-vyros-v-10-raz</li>
+<li>➖ https://www.rush-agency.ru/cases/upravlenie-reputaciej-dlya-magazina-odezhdy-dlya-ohoty</li>
+<li>➖ https://www.rush-agency.ru/cases/uvelichili-trafik-internet-magazina-verhnej-odezhdy-na-133-za-god</li>
+<li>➖ https://www.rush-agency.ru/cases/vzv-rost-vyruchki-v-16-raz</li>
+<li>➖ https://www.rush-agency.ru/cases/zakupki360-ru-rost-trafika-v-17-raz</li>
+<li>➖ https://www.rush-agency.ru/wp-content/uploads/2023/05/dogovor-na-seo-konsalting-dlya-sajta-2023_rush-agency.pdf</li>
+</ul>
+]]></description>
+</item>
+<item>
+<title>Nevsky Agency — главная — изменены текст</title>
+<link>https://nevsky.agency/</link>
+<guid isPermaLink="false">189352c70877570096a82e98ece68307dfe7c04eba705072b577824520492a4a</guid>
+<pubDate>Mon, 28 Dec 2026 17:46:13 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ 162 проекта в портфолио</li>
+<li>➕ KEIDJ Сайт лаунж-бара в Москве</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ 157 проектов в портфолио</li>
+<li>➖ KEIDJ Сайт кальянного лаунджа в Москве</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Nevsky Agency — SEO — изменены текст, ссылки</title>
 <link>https://nevsky.agency/seo</link>
