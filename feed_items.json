@@ -1,5 +1,138 @@
 [
   {
+    "title": "Ingate — блог — изменены ссылки",
+    "link": "https://ingate.ru/blog/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://ingate.ru/blog/2026-god-glazami-ingate</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://ingate.ru/blog/uvidel-reklamu-v-marte-kupil-v-sentyabre-ili-kak-agrobrendu-ne-poteryat-klienta-po-doroge</li>\n</ul>",
+    "date": "2026-12-29T17:59:44.100355+00:00",
+    "guid": "8a685297c4fb3455300f6cb1dafa6da63002072e077c05bf97cdad8419d0cade"
+  },
+  {
+    "title": "Ingate — услуги — изменены ссылки",
+    "link": "https://ingate.ru/uslugi/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://ingate.ru/blog/2026-god-glazami-ingate</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://ingate.ru/webinars/ot-ekrana-do-polki-kak-prodvigat-myaso-kolbasnye-izdeliya-v-2027-godu</li>\n</ul>",
+    "date": "2026-12-29T17:59:39.171039+00:00",
+    "guid": "d1479891b9ce7cb6beffbc32ed6ed2ef68eb52c9be915156266c424a1e8dd6bb"
+  },
+  {
+    "title": "Ingate — главная — изменены ссылки",
+    "link": "https://ingate.ru/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://ingate.ru/blog/2026-god-glazami-ingate</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://ingate.ru/blog/ingate-zapuskaet-novogodnyuyu-geo-igru-dlya-brendov-za-pyat-dney-pokazhem-chto-o-vas-govoryat-neyros</li>\n</ul>",
+    "date": "2026-12-29T17:59:38.359706+00:00",
+    "guid": "4210f9118959d8d4c608fed4f240f014ceb2b502e842ca2be1124cee019ae0c8"
+  },
+  {
+    "title": "IT-Agency — академия — изменены H3, текст, ссылки",
+    "link": "https://www.it-agency.ru/academy/",
+    "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Внедряем ИИ безопасно: разбираем риски и даём советы вместе с Self IT</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Как после созвона сохранить всю информацию в Телеграме с помощью нейросетей</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Внедряем ИИ безопасно: разбираем риски и даём советы вместе с Self IT</li>\n<li>➕ Владимир Шабасон, директор по стратегии в Self IT</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Как после созвона сохранить всю информацию в Телеграме с помощью нейросетей</li>\n<li>➖ Татьяна Коновалова, ведущий оптимизатор</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/academy/implementing-ai-safely</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.it-agency.ru/academy/bot-for-saving-a-call</li>\n</ul>",
+    "date": "2026-12-29T17:59:34.338811+00:00",
+    "guid": "5a0832496de95517b15ef9b99d641f7b0827ca4360f11e0988dd83fb0cfdc098"
+  },
+  {
+    "title": "IT-Agency — главная — изменены H3, текст, ссылки",
+    "link": "https://www.it-agency.ru/",
+    "description": "<h3>Изменения H3</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Внедряем ИИ безопасно: разбираем риски и даём советы вместе с Self IT</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ СтратПицца Парк</li>\n</ul>\n<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Академия ∙ 29 декабря</li>\n<li>➕ Внедряем ИИ безопасно: разбираем риски и даём советы вместе с Self IT</li>\n<li>➕ Владимир Шабасон, директор по стратегии в Self IT</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ Павел Злобин , ведущий диджитал-маркетолог</li>\n<li>➖ Мария Лем , ведущий оптимизатор</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.it-agency.ru/academy/implementing-ai-safely</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.it-agency.ru/events/stratpizza-2026</li>\n</ul>",
+    "date": "2026-12-29T17:59:33.154123+00:00",
+    "guid": "e224f5d933a6fcb42d0594a7aee48de60e04a3f36e2c0681807257fa8cc16de2"
+  },
+  {
+    "title": "Rush Agency — ORM — изменены ссылки",
+    "link": "https://www.rush-agency.ru/orm/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:31.707304+00:00",
+    "guid": "77d41489471b94021b5d5fccc6cbee1dde1bb91e4fcc648d1cd51688f5814c52"
+  },
+  {
+    "title": "Rush Agency — продвижение сайта в AI — изменены ссылки",
+    "link": "https://www.rush-agency.ru/prodvizhenie-sajta-v-ai/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:30.982567+00:00",
+    "guid": "27f7ebbe6c2c2eeaa08a1231704f716d46f3dbac88291838287f387708879a4a"
+  },
+  {
+    "title": "Rush Agency — продвижение сайта за рубежом — изменены ссылки",
+    "link": "https://www.rush-agency.ru/prodvizhenie-sajta-za-rubezhom/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:30.320272+00:00",
+    "guid": "253902c3aa754114a52c709781181a9ba95b43df7765c291c5a00e539c3f3c63"
+  },
+  {
+    "title": "Rush Agency — SEO-продвижение — изменены ссылки",
+    "link": "https://www.rush-agency.ru/seo-prodvizhenie/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:29.644333+00:00",
+    "guid": "d81d0009c4508e55feb1c285cd6a2cab394d2ced93b76784564bec78a91a7ef3"
+  },
+  {
+    "title": "Rush Agency — отзывы — изменены ссылки",
+    "link": "https://www.rush-agency.ru/reviews/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:28.973870+00:00",
+    "guid": "555fe401a035b7aec9c19f59faf41b8ebc6c8dadc08ace3f849ff3351caa556f"
+  },
+  {
+    "title": "Rush Agency — партнёры — изменены ссылки",
+    "link": "https://www.rush-agency.ru/partners/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:27.750194+00:00",
+    "guid": "89a22f7786d526a0b2e8bde233fc9f7f2b51a176a388ebb6f05b78d87828f970"
+  },
+  {
+    "title": "Rush Agency — вакансии — изменены ссылки",
+    "link": "https://www.rush-agency.ru/jobs/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:27.088461+00:00",
+    "guid": "d444fce217dae1ed03ad300a28aa87fae49aae0bd758709a0577abb69ebd9db0"
+  },
+  {
+    "title": "Rush Agency — контакты — изменены ссылки",
+    "link": "https://www.rush-agency.ru/contacts/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:26.440641+00:00",
+    "guid": "a3090e5e62c149f06fcbe05d9aeffeaa21f850e96fd5c011329a3e1f30362b7b"
+  },
+  {
+    "title": "Rush Agency — блог — изменены ссылки",
+    "link": "https://www.rush-agency.ru/blog/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:25.758584+00:00",
+    "guid": "ad6ae219d5011b27b59352846e7ca650b7718cf8b61781a4d8e2e1c0758f0232"
+  },
+  {
+    "title": "Rush Agency — о компании — изменены ссылки",
+    "link": "https://www.rush-agency.ru/about/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:22.829016+00:00",
+    "guid": "bdb94ea45c394b1112485ff666d7c61643f0e7e3d51e41abefe326f9b9fb2aa2"
+  },
+  {
+    "title": "Rush Agency — кейсы — изменены ссылки",
+    "link": "https://www.rush-agency.ru/cases/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:22.145540+00:00",
+    "guid": "e2a680a67b3e1c6330c144be9612f3117e4dd85ea749ea7c7192b4dac52f8c7e"
+  },
+  {
+    "title": "Rush Agency — главная — изменены ссылки",
+    "link": "https://www.rush-agency.ru/",
+    "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/serm/za-rubezhom</li>\n</ul>",
+    "date": "2026-12-29T17:59:21.487551+00:00",
+    "guid": "ba8c1f069471848dc34b3274f9c8f601e0250d724e7817ba48d223c1aec44829"
+  },
+  {
+    "title": "Nevsky Agency — Яндекс Директ — изменены текст, ссылки",
+    "link": "https://nevsky.agency/yandex-direct",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Продвижение на Авито объявления, чаты и заказы</li>\n<li>➕ Заявки из VK в CRM лид-формы, дубли и оплаты</li>\n<li>➕ Продвижение на Авито</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://nevsky.agency/lid-formy-vk</li>\n<li>➕ https://nevsky.agency/prodvizhenie-na-avito</li>\n</ul>",
+    "date": "2026-12-29T17:59:17.201710+00:00",
+    "guid": "ec2d3044472e4f4a2d84cb918d84e01cf29679245811bfc1343f8f269aad7fbb"
+  },
+  {
+    "title": "Nevsky Agency — главная — изменены текст, ссылки",
+    "link": "https://nevsky.agency/",
+    "description": "<h3>Изменения текста</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ Продвижение на Авито объявления, чаты и заказы</li>\n<li>➕ Заявки из VK в CRM лид-формы, дубли и оплаты</li>\n<li>➕ Продвижение на Авито</li>\n</ul>\n<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://nevsky.agency/lid-formy-vk</li>\n<li>➕ https://nevsky.agency/prodvizhenie-na-avito</li>\n</ul>",
+    "date": "2026-12-29T17:59:16.768100+00:00",
+    "guid": "0b9ef149bc3ce91a5d341a50c36e9ab0d51c6631a7892fda3a998671e89c84c1"
+  },
+  {
     "title": "Rush Agency — блог — изменены ссылки",
     "link": "https://www.rush-agency.ru/blog/",
     "description": "<h3>Изменения внутренних ссылок</h3>\n<p><strong>Добавлено:</strong></p>\n<ul>\n<li>➕ https://www.rush-agency.ru/blog/kupit-ssylki-dlya-prodvizheniya-sajta</li>\n<li>➕ https://www.rush-agency.ru/blog/prodvizhenie-angloyazychnogo-sajta</li>\n</ul>\n<p><strong>Удалено:</strong></p>\n<ul>\n<li>➖ https://www.rush-agency.ru/blog/lokalnoe-seo-dlya-veterinarnoj-kliniki</li>\n<li>➖ https://www.rush-agency.ru/blog/seo-strategii-dlya-aptek-2026</li>\n</ul>",
