@@ -5,7 +5,42 @@
 <description>Изменения отслеживаемых сайтов</description>
 <link>https://cvvetok.github.io/site-watch-rss/</link>
 <language>ru</language>
-<lastBuildDate>Wed, 30 Dec 2026 06:19:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:06:24 +0000</lastBuildDate>
+<item>
+<title>Rush Agency — кейсы — изменены H2, текст, ссылки</title>
+<link>https://www.rush-agency.ru/cases/</link>
+<guid isPermaLink="false">230499d0d1026bb5ebd92e86570d7136a0fc665743218b0a7ac06503c5bc2f3b</guid>
+<pubDate>Wed, 30 Dec 2026 15:05:52 +0000</pubDate>
+<description><![CDATA[
+<h3>Изменения H2</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ SEO без внедрений для игровой B2B-платформы: рост показов ×17 за 9 месяцев</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ SEO-продвижение для каталога новостроек Лондона</li>
+</ul>
+<h3>Изменения текста</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ SEO без внедрений для игровой B2B-платформы: рост показов ×17 за 9 месяцев</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ SEO-продвижение для каталога новостроек Лондона</li>
+</ul>
+<h3>Изменения внутренних ссылок</h3>
+<p><strong>Добавлено:</strong></p>
+<ul>
+<li>➕ https://www.rush-agency.ru/cases/b2b-platforma-igrovoy-industrii</li>
+</ul>
+<p><strong>Удалено:</strong></p>
+<ul>
+<li>➖ https://www.rush-agency.ru/cases/seo-novostrojki-londona</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Nevsky Agency — SEO — изменены текст, ссылки</title>
 <link>https://nevsky.agency/seo</link>
